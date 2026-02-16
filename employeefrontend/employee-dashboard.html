@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <div>
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/employee.js"></script>
+</head>
+<body>
+  <h2>Employee Dashboard</h2>
+
+  <!-- Employee details table -->
+  <div id="employeeDetails" ></div>
+
+  <!-- Action buttons -->
+  <div style="margin-top:20px;">
+    <button onclick="showEditForm()">Edit Profile</button>
+    <button onclick="showPasswordForm()">Change Password</button>
+  </div>
+
+  <!-- Hidden forms -->
+  <div id="editForm" style="display:none; margin-top:20px;">
+    <h3>Edit Profile</h3>
+    <form onsubmit="updateDetails(event)">
+      <label>Name:</label>
+      <input type="text" id="name"><br>
+      <label>Email:</label>
+      <input type="text" id="email"><br>
+      <label> Gender: </label>
+      <select id="gender">
+  <option value="Male">Male</option>
+  <option value="Female">Female</option>
+  <option value="Other">Other</option>
+</select><br>
+<br>
+
+      <!-- Salary excluded for employees -->
+      <button type="submit">Save Changes</button>
+    </form>
+  </div>
+
+  <div id="passwordForm" style="display:none; margin-top:20px;">
+    <h3>Change Password</h3>
+    <form onsubmit="updatePassword(event)">
+      <label>New Password:</label>
+      <input type="password" id="newPassword" required><br>
+      <button type="submit">Update Password</button>
+    </form>
+  </div>
+  </div>
+</body>
+</html>

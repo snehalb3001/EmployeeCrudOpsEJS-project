@@ -1,0 +1,102 @@
+/* Reset some defaults */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+#addForm.active {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Page header */
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  color: #0b7869;
+}
+
+/* Buttons */
+button {
+  background-color: #16bb82;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #0d7d81;
+}
+
+/* Special delete button */
+button.delete {
+  background-color: #700d17;
+}
+
+button.delete:hover {
+  background-color: #d91b2e;
+}
+
+/* Dashboard container */
+#employeeList, #editForm, #addForm {
+  background: #fff;
+  padding: 25px;
+  margin: 20px auto;
+  width: 90%;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Tables */
+.employee-table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+}
+
+.employee-table th {
+  background-color: #05adad;
+  color: white;
+  padding: 12px;
+  text-transform: uppercase;
+}
+
+.employee-table td {
+  border: 1px solid #e0e0e0;
+  padding: 10px;
+}
+
+.employee-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.employee-table tbody tr:hover {
+  background-color: #eef6ff;
+}
+
+/* Forms */
+form label {
+  display: inline-block;
+  width: 100px;
+  font-weight: bold;
+}
+
+form input, form select {
+  padding: 6px;
+  margin: 5px 0 15px 0;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <div>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/admin.js"></script>
+</head><body>
+  <div>
+  <h2> Welcome Admin</h2>
+  <button onclick="viewEmployees()">View Employees</button>
+  <button onclick="showAddForm()">Add Employee</button>
+
+  <div id="employeeList" style="margin-top:20px; display:none"></div>
+
+  <!-- Add Employee Form -->
+  <div id="addForm" style="display:none; margin-top:20px; background:#fff; padding:20px; border-radius:8px;">
+    <h3>Add Employee</h3>
+    <form onsubmit="addEmployee(event)">
+      <label>Name:</label>
+      <input type="text" id="addName" required><br><br>
+
+      <label>Email:</label>
+      <input type="email" id="addEmail" required><br><br>
+
+      <label>Password:</label>
+      <input type="password" id="addPassword" required><br><br>
+
+      <label>Role:</label>
+      <select id="addRole">
+        <option value="employee">Employee</option>
+        <option value="admin">Admin</option>
+      </select><br><br>
+
+      <label>Salary:</label>
+      <input type="number" id="addSalary" value="60000"><br><br>
+
+      <label>Gender:</label>
+      <select id="addGender">
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select><br><br>
+
+      <button type="submit">Save</button>
+      <button type="button" onclick="cancelAdd()">Cancel</button>
+    </form>
+  </div>
+</div>
+  <!-- Load JS at the end -->
+  <script src="js/admin.js"></script>
+</body>
+</html>
+

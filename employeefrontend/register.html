@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register Employee</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/auth.js"></script>
+  <script src="js/register.js"></script>
+</head>
+<div>
+  <!-- <h2>Register Employee (Admin only)</h2>
+  <form onsubmit="registerEmployee(event)">
+    <label>Name:</label>
+    <input type="text" id="name" required><br>
+    <label>Email:</label>
+    <input type="text" id="email" required><br>
+    <label>Password:</label>
+    <input type="password" id="password" required><br>
+    
+      <label>Gender:</label>
+       <select id="gender">
+     <option value="Male">Male</option>
+     <option value="Female">Female</option>
+      <option value="Other">Other</option>
+</select><br>
+    <label>Salary:</label>
+    <input type="text" id="salary"><br>
+    <button type="submit">Register</button>
+  </form> -->
+<div>
+  <h2>Employee Registration</h2>
+<form onsubmit="registerEmployee(event)">
+  <label>Name:</label>
+  <input type="text" id="name" required><br><br>
+
+  <label>Email:</label>
+  <input type="email" id="email" required><br><br>
+
+  <label>Password:</label>
+  <input type="password" id="password" required><br><br>
+
+  <label>Gender:</label>
+  <select id="gender">
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Other">Other</option>
+  </select><br><br>
+
+  <button type="submit">Register</button>
+</form>
+
+<div id="registerMessage" style="margin-top:20px;"></div>
+</div>
+</body>
+
+</body>
+</html>
